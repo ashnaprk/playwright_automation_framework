@@ -10,9 +10,11 @@ Playwright, JavaScript, Node.js, GitHub Actions
 - addAnEvent.spec.js, event booking flow
 
 ## Setup
+
 npm install
 npx playwright install
 npx playwright test
+
 
 ## Notes
 Test credentials are read from environment variables, not stored in the repo.
