@@ -11,9 +11,9 @@ Playwright, JavaScript, Node.js, GitHub Actions
 
 ## Setup
 
-npm install
-npx playwright install
-npx playwright test
+- npm install
+- npx playwright install
+- npx playwright test
 
 
 ## Notes
